@@ -1,91 +1,59 @@
 ---
 layout: cv
-title: Isaac Newtons's CV
+title: My Resume
 ---
-# Isaac Newton
-Physicist, Mathematician, Cambridge professor.
+# Davin van den Akker
+Rexburg, Idaho | 208-871-3441 | davinvandenakker@gmail.com
 
 <div id="webaddress">
-<a href="isaac@applesdofall.org">isaac@applesdofall.org</a>
-| <a href="http://en.wikipedia.org/wiki/Isaac_Newton">My wikipedia page</a>
+<a href="linkedin.com/in/davinvandenakker/">linkedin.com/in/davinvandenakker/</a>
+| <a href="github.com/davinnakker/">Github</a>
 <!-- | <a href="https://yourusername.github.io/datascience_portfolio/gh-pages/resume.pdf">Download PDF</a> -->
 | <a href="https://github.com/byuidatascience/datascience_portfolio/blob/gh-pages/resume.pdf">Download PDF</a>
 </div>
 
+## EDUCATION
 
-## Currently
-
-Standing on the shoulders of giants
-
-### Specialized in
-
-Laws of motion, gravitation, minting coins, disliking [Robert Hooke](http://en.wikipedia.org/wiki/Robert_Hooke)
+Brigham Young University - Idaho | B.S. in Computer Science | Expected Nov. 2027
+●​ Relevant Skills: Object-Oriented Programming, API Integration, Database Management.
 
 
-### Research interests
+## TECHNICAL SKILLS & CERTIFICATIONS
+● ​Languages: Python, SQL
+● ​Tools & Frameworks: FastAPI, GitHub, VS Code, Cursor, Hugging Face, Scikit-learn, Tensor Flow
+●​ Data & Databases: FAISS (Vector DB), SQLite/PostgreSQL, ETL Pipelines, Neural Networks
+● ​Certifications: Machine Learning Specialization (DeepLearning.AI/Stanford)
+  Completed: Supervised Learning, Neural Networks, Decision Trees
 
-Cooling, power series, optics, alchemy, planetary motions, apples.
+## TECHNICAL PROJECTS
+### AI-Powered Canvas Assignment Pipeline | Python, OpenAI API, SQL
 
+●​ Engineered an automated ETL pipeline that extracts academic data from the Canvas LMS API.
+●​ Implemented data transformation logic to clean, format, and structure raw JSON assignment data.
+●​ Integrated OpenAI’s GPT models to generate concise summaries for each assignment
+●​ Automated the loading of processed summaries into a SQL database for persistent storage and retrieval.Engineered an automated ETL pipeline that extracts academic data from the Canvas LMS API.
+●​ Implemented data transformation logic to clean, format, and structure raw JSON assignment data.
+●​ Integrated OpenAI’s GPT models to generate concise summaries for each assignment
+●​ Automated the loading of processed summaries into a SQL database for persistent storage and retrieval.
 
-## Education
+### Semantic Scripture Search Engine | FastAPI, Hugging Face, FAISS
+●​ Developed a high-performance search API using FastAPI to perform semantic queries across large
+datasets.
+●​ Processed and transformed scripture data from CSV formats into structured Python data classes.
+●​ Generated high-dimensional vector representations using Hugging Face embeddings.
+●​ Utilized FAISS (Facebook AI Similarity Search) to build a vector database, enabling sub-second similarity
+searches.
 
-`1654-1660`
-__The King's School, Grantham.__
-
-`June 1661 - now`
-__Trinity College, Cambridge__
-
-- Sizar
-
-`1667 - death`
-__Trinity College, Cambridge__
-
-- Fellow
-
-
-
-## Awards
-
-`2012`
-President, *Royal Society*, London, UK
-
-Associate, *French Academy of Science*, Paris, France
-
-
-
-## Publications
-
-<!-- A list is also available [online](http://scholar.google.co.uk/citations?user=LTOTl0YAAAAJ) -->
-
-### Journals
-
-`1669`
-Newton Sir I, De analysi per æquationes numero terminorum infinitas. 
-
-`1669`
-Lectiones opticæ.
-
-etc. etc. etc.
-
-### Patents
-
-`2012`
-Infinitesimal calculus for solutions to physics problems, [SMBC](http://www.techdirt.com/articles/20121011/09312820678/if-patents-had-been-around-time-newton.shtml) patent 001
-
-
-## Occupation
-
-`1600`
-__Royal Mint__, London
-
-- Warden
-- Minted coins
-
-`1600`
-__Lucasian professor of Mathematics__, Cambridge University
-
-
+## PROFESSIONAL EXPERIENCE
+### Sales Team Lead | Brightspeed | Jan. 2025 – Feb. 2025
+●​ Selected to lead a high-intensity, two-week sales expedition to Ohio, managing a team of employees.
+●​ Directed daily operations and strategy, ensuring team members met performance targets and maintained
+high morale.
+●​ Developed strong communication and negotiation skills, translating complex value propositions to diverse
+audiences.
+●​ Demonstrated rapid adaptability and problem-solving in a fast-paced, high-rejection environment.
 
 <!-- ### Footer
 
 Last updated: May 2013 -->
+
