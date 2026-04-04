@@ -327,44 +327,37 @@
   {
     "objectID": "resume.html",
     "href": "resume.html",
-    "title": "Isaac Newtons’s CV",
+    "title": "My Resume",
     "section": "",
-    "text": "Physicist, Mathematician, Cambridge professor.\n\nisaac@applesdofall.org | My wikipedia page  | Download PDF\n\n\n\nStanding on the shoulders of giants\n\n\nLaws of motion, gravitation, minting coins, disliking Robert Hooke\n\n\n\nCooling, power series, optics, alchemy, planetary motions, apples.\n\n\n\n\n1654-1660 The King’s School, Grantham.\nJune 1661 - now Trinity College, Cambridge\n\nSizar\n\n1667 - death Trinity College, Cambridge\n\nFellow\n\n\n\n\n2012 President, Royal Society, London, UK\nAssociate, French Academy of Science, Paris, France\n\n\n\n\n\n\n1669 Newton Sir I, De analysi per æquationes numero terminorum infinitas.\n1669 Lectiones opticæ.\netc. etc. etc.\n\n\n\n2012 Infinitesimal calculus for solutions to physics problems, SMBC patent 001\n\n\n\n\n1600 Royal Mint, London\n\nWarden\nMinted coins\n\n1600 Lucasian professor of Mathematics, Cambridge University"
-  },
-  {
-    "objectID": "resume.html#currently",
-    "href": "resume.html#currently",
-    "title": "Isaac Newtons’s CV",
-    "section": "",
-    "text": "Standing on the shoulders of giants\n\n\nLaws of motion, gravitation, minting coins, disliking Robert Hooke\n\n\n\nCooling, power series, optics, alchemy, planetary motions, apples."
+    "text": "Rexburg, Idaho | 208-871-3441 | davinvandenakker@gmail.com\n\nlinkedin.com/in/davinvandenakker/ | Github  | Download PDF\n\n\n\nBrigham Young University - Idaho | B.S. in Computer Science | Expected Nov. 2027 ●​ Relevant Skills: Object-Oriented Programming, API Integration, Database Management.\n\n\n\n● ​Languages: Python, SQL ● ​Tools & Frameworks: FastAPI, GitHub, VS Code, Cursor, Hugging Face, Scikit-learn, Tensor Flow ●​ Data & Databases: FAISS (Vector DB), SQLite/PostgreSQL, ETL Pipelines, Neural Networks ● ​Certifications: Machine Learning Specialization (DeepLearning.AI/Stanford) Completed: Supervised Learning, Neural Networks, Decision Trees\n\n\n\n\n\n●​ Engineered an automated ETL pipeline that extracts academic data from the Canvas LMS API. ●​ Implemented data transformation logic to clean, format, and structure raw JSON assignment data. ●​ Integrated OpenAI’s GPT models to generate concise summaries for each assignment ●​ Automated the loading of processed summaries into a SQL database for persistent storage and retrieval.Engineered an automated ETL pipeline that extracts academic data from the Canvas LMS API. ●​ Implemented data transformation logic to clean, format, and structure raw JSON assignment data. ●​ Integrated OpenAI’s GPT models to generate concise summaries for each assignment ●​ Automated the loading of processed summaries into a SQL database for persistent storage and retrieval.\n\n\n\n●​ Developed a high-performance search API using FastAPI to perform semantic queries across large datasets. ●​ Processed and transformed scripture data from CSV formats into structured Python data classes. ●​ Generated high-dimensional vector representations using Hugging Face embeddings. ●​ Utilized FAISS (Facebook AI Similarity Search) to build a vector database, enabling sub-second similarity searches.\n\n\n\n\n\n\n●​ Selected to lead a high-intensity, two-week sales expedition to Ohio, managing a team of employees. ●​ Directed daily operations and strategy, ensuring team members met performance targets and maintained high morale. ●​ Developed strong communication and negotiation skills, translating complex value propositions to diverse audiences. ●​ Demonstrated rapid adaptability and problem-solving in a fast-paced, high-rejection environment."
   },
   {
     "objectID": "resume.html#education",
     "href": "resume.html#education",
-    "title": "Isaac Newtons’s CV",
+    "title": "My Resume",
     "section": "",
-    "text": "1654-1660 The King’s School, Grantham.\nJune 1661 - now Trinity College, Cambridge\n\nSizar\n\n1667 - death Trinity College, Cambridge\n\nFellow"
+    "text": "Brigham Young University - Idaho | B.S. in Computer Science | Expected Nov. 2027 ●​ Relevant Skills: Object-Oriented Programming, API Integration, Database Management."
   },
   {
-    "objectID": "resume.html#awards",
-    "href": "resume.html#awards",
-    "title": "Isaac Newtons’s CV",
+    "objectID": "resume.html#technical-skills-certifications",
+    "href": "resume.html#technical-skills-certifications",
+    "title": "My Resume",
     "section": "",
-    "text": "2012 President, Royal Society, London, UK\nAssociate, French Academy of Science, Paris, France"
+    "text": "● ​Languages: Python, SQL ● ​Tools & Frameworks: FastAPI, GitHub, VS Code, Cursor, Hugging Face, Scikit-learn, Tensor Flow ●​ Data & Databases: FAISS (Vector DB), SQLite/PostgreSQL, ETL Pipelines, Neural Networks ● ​Certifications: Machine Learning Specialization (DeepLearning.AI/Stanford) Completed: Supervised Learning, Neural Networks, Decision Trees"
   },
   {
-    "objectID": "resume.html#publications",
-    "href": "resume.html#publications",
-    "title": "Isaac Newtons’s CV",
+    "objectID": "resume.html#technical-projects",
+    "href": "resume.html#technical-projects",
+    "title": "My Resume",
     "section": "",
-    "text": "1669 Newton Sir I, De analysi per æquationes numero terminorum infinitas.\n1669 Lectiones opticæ.\netc. etc. etc.\n\n\n\n2012 Infinitesimal calculus for solutions to physics problems, SMBC patent 001"
+    "text": "●​ Engineered an automated ETL pipeline that extracts academic data from the Canvas LMS API. ●​ Implemented data transformation logic to clean, format, and structure raw JSON assignment data. ●​ Integrated OpenAI’s GPT models to generate concise summaries for each assignment ●​ Automated the loading of processed summaries into a SQL database for persistent storage and retrieval.Engineered an automated ETL pipeline that extracts academic data from the Canvas LMS API. ●​ Implemented data transformation logic to clean, format, and structure raw JSON assignment data. ●​ Integrated OpenAI’s GPT models to generate concise summaries for each assignment ●​ Automated the loading of processed summaries into a SQL database for persistent storage and retrieval.\n\n\n\n●​ Developed a high-performance search API using FastAPI to perform semantic queries across large datasets. ●​ Processed and transformed scripture data from CSV formats into structured Python data classes. ●​ Generated high-dimensional vector representations using Hugging Face embeddings. ●​ Utilized FAISS (Facebook AI Similarity Search) to build a vector database, enabling sub-second similarity searches."
   },
   {
-    "objectID": "resume.html#occupation",
-    "href": "resume.html#occupation",
-    "title": "Isaac Newtons’s CV",
+    "objectID": "resume.html#professional-experience",
+    "href": "resume.html#professional-experience",
+    "title": "My Resume",
     "section": "",
-    "text": "1600 Royal Mint, London\n\nWarden\nMinted coins\n\n1600 Lucasian professor of Mathematics, Cambridge University"
+    "text": "●​ Selected to lead a high-intensity, two-week sales expedition to Ohio, managing a team of employees. ●​ Directed daily operations and strategy, ensuring team members met performance targets and maintained high morale. ●​ Developed strong communication and negotiation skills, translating complex value propositions to diverse audiences. ●​ Demonstrated rapid adaptability and problem-solving in a fast-paced, high-rejection environment."
   },
   {
     "objectID": "Cleansing_Projects/project5.html",
